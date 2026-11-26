@@ -112,3 +112,7 @@ AirCard 是一款 macOS 工具，通过 USB 连接 iPhone，自定义 Apple Wall
 - **原作者及贡献者：**[Mak5er](https://github.com/Mak5er)、[Lumid-Off](https://github.com/Lumid-Off)，以及提供底层 [AirLift](https://github.com/0xjohnnydev/airlift) 的 [0xjohnny](https://github.com/0xjohnnydev)。喜欢这个项目，可以给[原项目](https://github.com/Mak5er/AirCard)点个 Star，或通过[原作者支持入口](README.upstream.md#support)支持开发。
 
 上游代码遵循 [MIT License](LICENSE)，原有版权声明保持不变。新增素材由本仓库维护者提供，不自动适用代码的 MIT 授权，详见[素材说明](assets/skins/README.md)。本指南及示例卡面不代表 Apple 或任何银行的官方产品。
+
+## 维护者
+
+本指南由 **Bryce Yu（野生Bryce）** 整理维护 · [GitHub](https://github.com/BryceYuuu) · [YouTube](https://www.youtube.com/@humanpatch3)
